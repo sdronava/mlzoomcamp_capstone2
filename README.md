@@ -168,12 +168,66 @@ Response headers
 - Try your own json inputs!
 
 
-### Option 2: Testing Final Model on local
 
-### Option 3: Building Docker Image Locally 
+### Option 2: Building Docker Image Locally 
+
+The instructions to build a local docker image instead of running it from the image in DockerHub are described below. This project used Astral's  "uv" (https://astral.sh/blog/uv) as package and dependency manager. If you use something else, please follow equivalent instructions.
+
+- GitHub Source Code URL: https://github.com/sdronava/mlzoomcamp_capstone2 
+- On a Terminal, Run the following commands that:
+   - download source code
+   - cd to downloaded folder
+   - sync dependencies with downloaded uv.lock file
+   - build docker image
+   - run docker image
+
+```
+git clone https://github.com/sdronava/mlzoomcamp_capstone2.git
+cd mlzoomcamp_capstone2
+uv sync
+docker build -t test_srinath_capstone:latest .
+docker run -p 9696:9696 test_srinath_capstone:latest
+
+```
+
+Once this is done, the istructions to test the application are exactly the same as in Option 1. Please refer to that documentation
+
+### Option 3: Testing Final Model on local
+
+To test the model locally directly using Python, you need to do the following:
+
+- GitHub Source Code URL: https://github.com/sdronava/mlzoomcamp_capstone2 
+- On a terminal, do the following:
+    - Download the source code for the project using URL given above.
+    - cd to the folder
+    - sync dependencies with downloaded uv.lock file
+    - Add additional dependencies used for training by doing a pip install
+    - Run train.py to build the model.
+    - Run predict.py to run the model locally on port 9696
+    - On a different terminal, run test.py
+
+
+```
+git clone https://github.com/sdronava/mlzoomcamp_capstone2.git
+cd mlzoomcamp_capstone2
+uv sync
+uv pip install -r requirements_train.txt
+uv run python train.py
+uv run python test.py
+negative result: 0.073395506
+positive result: 0.53730667
+
+```
 
 ### Option 4: Validating EDA from Jupyter notebook.ipynb Locally
 
+Load the Jupyter Notebook called notebook.ipynb OR browse the file on GitHub to see the results.
+
+The dependencies needed to run notebook.ipynb are provided in the files:
+- requirements_notebook.txt
+- pyproject_notebook.toml
+
+Use the appropriate file for your environment and test it out.
 
 # GIT Repo and Screenshot Captures
 
