@@ -1,0 +1,599 @@
+[
+  [
+    "DEVICE_TYPE_W144",
+    {
+      "variable_label": "The device used in the latest access of the survey link",
+      "enum": {
+        "Laptop/PC": "1",
+        "Smartphone": "2",
+        "Tablet": "3",
+        "SmartTV": "4",
+        "None of the above": "5"
+      }
+    }
+  ],
+  [
+    "DOV_ASKFB_W144",
+    {
+      "variable_label": "Data only variable for asking Facebook (FB) module",
+      "enum": {
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "DOV_ASKIG_W144",
+    {
+      "variable_label": "Data only variable for asking Instagram (IG) module",
+      "enum": {
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "DOV_USE4_W144",
+    {
+      "variable_label": "Data only variable for using all four platforms",
+      "enum": {
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_AGECAT",
+    {
+      "variable_label": "Age category",
+      "enum": {
+        "18-29": "1",
+        "30-49": "2",
+        "50-64": "3",
+        "65+": "4",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_ATTENDPER",
+    {
+      "variable_label": "Religious service attendance in person",
+      "enum": {
+        "More than once a week": "1",
+        "Once a week": "2",
+        "Once or twice a month": "3",
+        "A few times a year": "4",
+        "Seldom": "5",
+        "Never": "6",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_BIRTHPLACE",
+    {
+      "variable_label": "Birthplace",
+      "enum": {
+        "U.S. \u2013 50 states, District of Columbia": "1",
+        "U.S. \u2013 Puerto Rico": "2",
+        "U.S. \u2013 other territory": "3",
+        "Another country": "4",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_BORN",
+    {
+      "variable_label": "Born-again or evangelical Christian",
+      "enum": {
+        "Yes, born-again or evangelical Christian": "1",
+        "No, not born-again or evangelical Christian": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_CDIVISION",
+    {
+      "variable_label": "Census division",
+      "enum": {
+        "New England": "1",
+        "Middle Atlantic": "2",
+        "East North Central": "3",
+        "West North Central": "4",
+        "South Atlantic": "5",
+        "East South Central": "6",
+        "West South Central": "7",
+        "Mountain": "8",
+        "Pacific": "9"
+      }
+    }
+  ],
+  [
+    "F_CREGION",
+    {
+      "variable_label": "Census region",
+      "enum": {
+        "Northeast": "1",
+        "Midwest": "2",
+        "South": "3",
+        "West": "4"
+      }
+    }
+  ],
+  [
+    "F_EDUCCAT",
+    {
+      "variable_label": "Education level category",
+      "enum": {
+        "College graduate+": "1",
+        "Some College": "2",
+        "H.S. graduate or less": "3",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_EDUCCAT2",
+    {
+      "variable_label": "Education level category 2",
+      "enum": {
+        "Less than high school": "1",
+        "High school graduate": "2",
+        "Some college, no degree": "3",
+        "Associate degree": "4",
+        "College graduate/some post grad": "5",
+        "Postgraduate": "6",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_GENDER",
+    {
+      "variable_label": "Gender",
+      "enum": {
+        "A man": "1",
+        "A woman": "2",
+        "In some other way": "3",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_HISP",
+    {
+      "variable_label": "Hispanic identification",
+      "enum": {
+        "Yes": "1",
+        "No": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_HISP_ORIGIN",
+    {
+      "variable_label": "Hispanic origin",
+      "enum": {
+        "Mexican": "1",
+        "Puerto Rican": "2",
+        "Cuban": "3",
+        "Dominican": "4",
+        "Salvadoran": "5",
+        "Spanish": "6",
+        "Other Central American": "7",
+        "Other South American": "8",
+        "Other country": "97",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_IDEO",
+    {
+      "variable_label": "Ideology",
+      "enum": {
+        "Very conservative": "1",
+        "Conservative": "2",
+        "Moderate": "3",
+        "Liberal": "4",
+        "Very liberal": "5",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_INC_SDT1",
+    {
+      "variable_label": "Family income",
+      "enum": {
+        "Less than $30,000": "1",
+        "$30,000 to less than $40,000": "2",
+        "$40,000 to less than $50,000": "3",
+        "$50,000 to less than $60,000": "4",
+        "$60,000 to less than $70,000": "5",
+        "$70,000 to less than $80,000": "6",
+        "$80,000 to less than $90,000": "7",
+        "$90,000 to less than $100,000": "8",
+        "$100,000 or more": "9",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_INC_TIER2",
+    {
+      "variable_label": "Income tier 3-way",
+      "enum": {
+        "Lower income": "1",
+        "Middle income": "2",
+        "Upper income": "3",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_INTFREQ",
+    {
+      "variable_label": "Frequency of internet use",
+      "enum": {
+        "Almost constantly": "1",
+        "Several times a day": "2",
+        "About once a day": "3",
+        "Several times a week": "4",
+        "Less often": "5",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_MARITAL",
+    {
+      "variable_label": "Marital status",
+      "enum": {
+        "Married": "1",
+        "Living with a partner": "2",
+        "Divorced": "3",
+        "Separated": "4",
+        "Widowed": "5",
+        "Never been married": "6",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_METRO",
+    {
+      "variable_label": "Metropolitan area indicator",
+      "enum": {
+        "Metropolitan": "1",
+        "Non-metropolitan": "2"
+      }
+    }
+  ],
+  [
+    "F_PARTYLN_FINAL",
+    {
+      "variable_label": "Party lean",
+      "enum": {
+        "The Republican Party": "1",
+        "The Democratic Party": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_PARTYSUMIDEO_FINAL",
+    {
+      "variable_label": "Combining ideology and party identification",
+      "enum": {
+        "Conservative Rep/Lean": "1",
+        "Moderate/Liberal Rep/Lean": "2",
+        "Moderate/Conservative Dem/Lean": "3",
+        "Liberal Dem/Lean": "4",
+        "Refused either F_IDEO or F_PARTYSUM_FINAL": "9"
+      }
+    }
+  ],
+  [
+    "F_PARTYSUM_FINAL",
+    {
+      "variable_label": "Party summary",
+      "enum": {
+        "Rep/Lean Rep": "1",
+        "Dem/Lean Dem": "2",
+        "DK/Refused/No lean": "9"
+      }
+    }
+  ],
+  [
+    "F_PARTY_FINAL",
+    {
+      "variable_label": "Party",
+      "enum": {
+        "Republican": "1",
+        "Democrat": "2",
+        "Independent": "3",
+        "Something else": "4",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_RACECMB",
+    {
+      "variable_label": "Combining Race",
+      "enum": {
+        "White": "1",
+        "Black or African-American": "2",
+        "Asian or Asian-American": "3",
+        "Mixed Race": "4",
+        "Or some other race": "5",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_RACETHNMOD",
+    {
+      "variable_label": "Race-Ethnicity",
+      "enum": {
+        "White non-Hispanic": "1",
+        "Black non-Hispanic": "2",
+        "Hispanic": "3",
+        "Other": "4",
+        "Asian non-Hispanic": "5",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_REG",
+    {
+      "variable_label": "REG.   Voter registration",
+      "enum": {
+        "You are ABSOLUTELY CERTAIN that you are registered to vote at your current address": "1",
+        "You are PROBABLY registered, but there is a chance your registration has lapsed": "2",
+        "You are NOT registered to vote at your current address/Refused/Missing": "3"
+      }
+    }
+  ],
+  [
+    "F_RELIG",
+    {
+      "variable_label": "Religion",
+      "enum": {
+        "Protestant": "1",
+        "Roman Catholic": "2",
+        "Mormon (Church of Jesus Christ of Latter-day Saints or LDS)": "3",
+        "Orthodox (such as Greek, Russian, or some other Orthodox church)": "4",
+        "Jewish": "5",
+        "Muslim": "6",
+        "Buddhist": "7",
+        "Hindu": "8",
+        "Atheist": "9",
+        "Agnostic": "10",
+        "Other": "11",
+        "Nothing in particular": "12",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_RELIGCAT1",
+    {
+      "variable_label": "Condensed 4-way religion variable",
+      "enum": {
+        "Protestant": "1",
+        "Catholic": "2",
+        "Unaffiliated": "3",
+        "Other": "4",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_USR_SELFID",
+    {
+      "variable_label": " Self-identified Urban, Suburban, Rural (USR)",
+      "enum": {
+        "Urban": "1",
+        "Suburban": "2",
+        "Rural": "3",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_VOLSUM",
+    {
+      "variable_label": "Volunteerism status",
+      "enum": {
+        "Yes": "1",
+        "No": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "F_YEARSINUS_RECODE",
+    {
+      "variable_label": "Years lived in the United States (excluding Puerto Rico or other U.S. territories) - 4 category",
+      "enum": {
+        "Born in US (not including unincorporated territories)": "1",
+        "0-10 years": "2",
+        "11-20 years": "3",
+        "21+ years": "4",
+        "DK/Ref": "99"
+      }
+    }
+  ],
+  [
+    "LANG_W144",
+    {
+      "variable_label": " Language of interview",
+      "enum": {
+        "English": "1",
+        "Spanish": "2"
+      }
+    }
+  ],
+  [
+    "SMUSE2_a_W144",
+    {
+      "variable_label": "Facebook // About how often do you visit or use\u2026",
+      "enum": {
+        "Almost constantly": "1",
+        "Several times a day": "2",
+        "About once a day": "3",
+        "A few times a week": "4",
+        "About once a week": "5",
+        "Every few weeks or less often": "6",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SMUSE2_c_W144",
+    {
+      "variable_label": "X (formerly Twitter) // About how often do you visit or use\u2026",
+      "enum": {
+        "Almost constantly": "1",
+        "Several times a day": "2",
+        "About once a day": "3",
+        "A few times a week": "4",
+        "About once a week": "5",
+        "Every few weeks or less often": "6",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SMUSE2_d_W144",
+    {
+      "variable_label": "Instagram // About how often do you visit or use\u2026",
+      "enum": {
+        "Almost constantly": "1",
+        "Several times a day": "2",
+        "About once a day": "3",
+        "A few times a week": "4",
+        "About once a week": "5",
+        "Every few weeks or less often": "6",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SMUSE2_i_W144",
+    {
+      "variable_label": "TikTok // About how often do you visit or use\u2026",
+      "enum": {
+        "Almost constantly": "1",
+        "Several times a day": "2",
+        "About once a day": "3",
+        "A few times a week": "4",
+        "About once a week": "5",
+        "Every few weeks or less often": "6",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SMUSE_a_W144",
+    {
+      "variable_label": "Facebook // Please indicate whether or not you ever use the following websites or apps.",
+      "enum": {
+        "Yes, use this": "1",
+        "No, don\u2019t use this": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SMUSE_c_W144",
+    {
+      "variable_label": "X (formerly Twitter) // Please indicate whether or not you ever use the following websites or apps.",
+      "enum": {
+        "Yes, use this": "1",
+        "No, don\u2019t use this": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SMUSE_d_W144",
+    {
+      "variable_label": "Instagram // Please indicate whether or not you ever use the following websites or apps.",
+      "enum": {
+        "Yes, use this": "1",
+        "No, don\u2019t use this": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SMUSE_i_W144",
+    {
+      "variable_label": "TikTok // Please indicate whether or not you ever use the following websites or apps.",
+      "enum": {
+        "Yes, use this": "1",
+        "No, don\u2019t use this": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SOCIALNEWS2_a_W144",
+    {
+      "variable_label": "Facebook // Do you regularly get news or news headlines on any of the following social media sites or apps? By news we mean information about events and issues that involve more than just your friends or family.",
+      "enum": {
+        "Yes, regularly get news on this": "1",
+        "No, don\u2019t regularly get news on this": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SOCIALNEWS2_c_W144",
+    {
+      "variable_label": "X (formerly Twitter) // Do you regularly get news or news headlines on any of the following social media sites or apps? By news we mean information about events and issues that involve more than just your friends or family.",
+      "enum": {
+        "Yes, regularly get news on this": "1",
+        "No, don\u2019t regularly get news on this": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SOCIALNEWS2_d_W144",
+    {
+      "variable_label": "Instagram // Do you regularly get news or news headlines on any of the following social media sites or apps? By news we mean information about events and issues that involve more than just your friends or family.",
+      "enum": {
+        "Yes, regularly get news on this": "1",
+        "No, don\u2019t regularly get news on this": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "SOCIALNEWS2_i_W144",
+    {
+      "variable_label": "TikTok // Do you regularly get news or news headlines on any of the following social media sites or apps? By news we mean information about events and issues that involve more than just your friends or family.",
+      "enum": {
+        "Yes, regularly get news on this": "1",
+        "No, don\u2019t regularly get news on this": "2",
+        "Refused": "99"
+      }
+    }
+  ],
+  [
+    "XRAND_FB_IG_W144",
+    {
+      "variable_label": "Flag to randomly assign panelists to answer module about either Facebook or Instagram if they use all four social media platforms.",
+      "enum": {
+        "Facebook": "1",
+        "Instagram": "2"
+      }
+    }
+  ]
+]
