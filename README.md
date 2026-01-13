@@ -109,6 +109,73 @@ This CSV dataset contains survey responses from 10,454 U.S. adults, including va
 - **codebook.csv**: is a csv copy of raw/ATP W144 Codebook.xslx
 - **data.csv**:  is a copy of raw/ATP W144.csv. This was created to keep the raw data clean.
 
+# Instructions
+
+### Option 1: Download FastAPI SM News Prediction From DockerHub and Test
+https://hub.docker.com/repository/docker/dvsrinath/mlzoomcamp_capstone/general
+
+Prerequisite: 
+Needs docker runtime available from a shell. That is, you can run docker and docker--version successfully from a Terminal
+Assumes connection to dockerhub and are able to download images.
+
+- On a Terminal, download and run docker image:
+
+```
+docker pull dvsrinath/mlzoomcamp_capstone:1.0.0
+docker run -p 9696:9696 dvsrinath/mlzoomcamp_capstone:1.0.0
+
+```
+The output of a successfully running docker image/app looks something like this:
+
+```
+~ % docker run -p 9696:9696 dvsrinath/mlzoomcamp_capstone:1.0.0
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:9696 (Press CTRL+C to quit)
+INFO:     192.168.65.1:33584 - "GET /docs HTTP/1.1" 200 OK
+```
+
+- Open this in a browser: http://localhost:9696/docs
+- Expand the green POST section by clicking on it
+- Click on "Try it Out"
+- Copy contents of EITHER ***pos_example.json*** or ***neg_example.json*** and paste it in the Request Body's Edit Value section.
+  (Overwrite the default contents)
+  pos_example.json
+- Click on Execute
+- Scroll down and check Responses section. A successful response looks like this (the response is true/false depending on pos or neg example):
+
+```
+Request URL
+http://localhost:9696/predict
+Server response
+Code	Details
+200	
+Response body
+Download
+{
+  "social_median_for_news_user_probability": 0.5373066663742065,
+  "social_median_for_news_user": true
+}
+Response headers
+ content-length: 97 
+ content-type: application/json 
+ date: Tue,13 Jan 2026 16:50:07 GMT 
+ server: uvicorn 
+
+```
+
+
+
+
+### Option 2: Testing Final Model on local
+
+### Option 3: Building Docker Image Locally 
+
+### Option 4: Validating EDA from Jupyter notebook.ipynb Locally
+
+
+# GIT Repo and Screenshot Captures
 
 ## Contents of GIT repository
 
