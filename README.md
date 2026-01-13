@@ -141,7 +141,8 @@ INFO:     192.168.65.1:33584 - "GET /docs HTTP/1.1" 200 OK
 - Click on "Try it Out"
 - Copy contents of EITHER ***pos_example.json*** or ***neg_example.json*** and paste it in the Request Body's Edit Value section.
   (Overwrite the default contents)
-  pos_example.json
+  pos_example.json - https://github.com/sdronava/mlzoomcamp_capstone2/blob/main/pos_example.json
+  neg_example.json - https://github.com/sdronava/mlzoomcamp_capstone2/blob/main/neg_example.json
 - Click on Execute
 - Scroll down and check Responses section. A successful response looks like this (the response is true/false depending on pos or neg example):
 
@@ -164,8 +165,7 @@ Response headers
  server: uvicorn 
 
 ```
-
-
+- Try your own json inputs!
 
 
 ### Option 2: Testing Final Model on local
