@@ -117,18 +117,21 @@ This CSV dataset contains survey responses from 10,454 U.S. adults, including va
 | codebook.csv | data or schema definition with labels and descriptions of fields and values |
 | data.csv | a copy of the survey data used for analysis|
 | Dockerfile | Dockerfile with the |
-| eda_with_sm_data | eda_with_sm_data |
-| main.py | main.py |
-| model.bin | model.bin |
-| notebook.ipynb | notebook.ipynb |
-| predict.py | predict.py |
-| pyproject.toml | pyproject.toml |
-| raw | raw |
-| README.md | README.md |
-| requirements_notebook.txt | requirements_notebook.txt |
-| rough | rough |
-| test.py | test.py |
-| train.py | train.py |
+| model.bin | The final xgboost based model that is served via Docker |
+| notebook.ipynb | EDA and Model testing that was used create the final model.bin |
+| predict.py | FastAPI app runing on uvicorn webserver, served via Docker |
+| pyproject.toml | uv project toml file used to build the docker image|
+| rough | A folder with some data that was collected and saved manually or using code snippets, left for personal reference |
+| test.py | A way to test the model created using train.py. The instructions to run are given in the insturctions section |
+| train.py | The final selected model was built and saved using train.py. The output model.bin is used by Dockerfile |
+| | |
+| eda_with_sm_data | The Jupyter notebook for the discarded analysis with Social Media data|
+| raw | The original data source and all the files that were downloaded from PEW research site |
+| README.md | This file |
+| pyproject_notebook.toml | The toml file that has dependencies to run the notebook.ipynb
+| requirements_notebook.txt | The requirements.txt file to be used to load and test notebook.ipynb |
+| requirements_train.txt | The requirements.txt used to run train.py and test test.py
+
 | uv.lock | uv.lock |
 
 
